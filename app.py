@@ -5,3 +5,7 @@ def hello():
 
 if __name__ == "__main__":
     hello()
+
+# Test feature
+def test_feature():
+    print('Testing merge queue!')
